@@ -1,0 +1,13 @@
+[package]
+name = "pnorm-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Janneke Richter"]
+description = "Lexical path normaliser that flags traversal attempts"
+license = "MIT"
+
+[dependencies]
+
+[[bin]]
+name = "pnorm"
+path = "src/main.rs"
