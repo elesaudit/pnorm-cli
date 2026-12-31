@@ -16,3 +16,6 @@ given. `--json` emits one object per path instead. Exit status is 0 for clean
 input, 1 when a traversal attempt was reported, and 2 for a usage error.
 
 Tests: `cargo test`
+
+`normalize::is_within(root, candidate)` applies the same rewrite to both
+sides and answers whether the candidate stays under the root.
